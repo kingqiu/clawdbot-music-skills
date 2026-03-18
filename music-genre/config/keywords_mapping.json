@@ -1,0 +1,38 @@
+{
+  "深夜,放松,冥想,安静,睡觉前,睡前,睡眠,助眠": {
+    "genres": ["Dark Ambient", "Space Ambient", "Drone", "Ambient"],
+    "reason": "适合夜晚独处或入睡前，营造宁静氛围"
+  },
+  "写代码,专注,工作,学习": {
+    "genres": ["IDM", "Glitch", "Techno", "Ambient Techno"],
+    "reason": "节奏清晰，不会过于打扰，有助于专注"
+  },
+  "运动,跑步,健身,有活力": {
+    "genres": ["Drum and Bass", "Hardcore Punk", "Electro House"],
+    "reason": "节奏快速，能量充沛"
+  },
+  "emo,悲伤,难过,抑郁": {
+    "genres": ["Sadcore", "Slowcore", "Dream Pop", "Shoegaze"],
+    "reason": "共鸣情感，提供情绪出口"
+  },
+  "治愈,温暖,阳光,开心": {
+    "genres": ["Ambient Pop", "Chillwave", "Synthpop", "Indie Pop"],
+    "reason": "轻松愉悦，提升心情"
+  },
+  "空灵,梦幻,飘渺": {
+    "genres": ["Dream Pop", "Shoegaze", "Ethereal", "Space Ambient"],
+    "reason": "音色朦胧，营造梦幻氛围"
+  },
+  "暗黑,压抑,恐怖": {
+    "genres": ["Dark Ambient", "Industrial", "Black Metal", "Noise"],
+    "reason": "强调阴暗、不和谐的氛围"
+  },
+  "电子,科技感,未来": {
+    "genres": ["Techno", "IDM", "Electronica", "Ambient Techno"],
+    "reason": "合成器为主，具有科技美学"
+  },
+  "复古,怀旧,80年代": {
+    "genres": ["Synthwave", "Vaporwave", "Chillwave", "Italo Disco"],
+    "reason": "复古未来主义，致敬 80-90 年代"
+  }
+}

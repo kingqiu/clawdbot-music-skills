@@ -1,0 +1,65 @@
+# Suno Music Skill Configuration
+# 复制此文件为 suno.conf 并填写你的配置
+
+# ===========================================
+# 必填配置
+# ===========================================
+
+# SunoAPI Key (必填)
+# 获取地址: https://sunoapi.org/api-key
+# 注册并获取 API Key，然后填写到下面
+SUNO_API_KEY=your_api_key_here
+
+# ===========================================
+# 可选配置
+# ===========================================
+
+# API Base URL (通常不需要修改)
+SUNO_API_BASE_URL=https://api.sunoapi.org/api/v1
+
+# 默认模型版本
+# 可选值: V4, V4_5, V4_5PLUS, V4_5ALL, V5
+# V4: 最高质量，最长 4 分钟
+# V4_5: 高级功能，最长 8 分钟
+# V4_5PLUS: 更丰富音效，最长 8 分钟
+# V4_5ALL: 更好歌曲结构，最长 8 分钟
+# V5: 更快生成，更佳音质，最长 8 分钟
+SUNO_DEFAULT_MODEL=V4_5
+
+# 超时设置（秒）
+# 生成音乐的最大等待时间
+SUNO_TIMEOUT=600
+
+# 轮询间隔（毫秒）
+# 查询任务状态的间隔时间
+SUNO_POLL_INTERVAL=30000
+
+# 回调 URL（可选）
+# 如果你有公网服务器，可以设置回调 URL 来接收完成通知
+# 这样就不需要轮询查询状态了
+# SUNO_CALLBACK_URL=https://your-server.com/callback
+
+# ===========================================
+# 说明
+# ===========================================
+#
+# 1. 获取 API Key:
+#    - 访问 https://sunoapi.org/api-key
+#    - 注册账号并登录
+#    - 复制 API Key
+#
+# 2. 配置文件:
+#    - 复制此文件为 suno.conf
+#    - 粘贴你的 API Key
+#    - 保存文件
+#
+# 3. 测试:
+#    - cd /usr/lib/node_modules/clawdbot/skills/suno-music
+#    - npm install
+#    - npm test
+#
+# 4. 集成到 Clawdbot:
+#    - Clawdbot 会自动读取 config/suno.conf
+#    - 使用 SUNO_API_KEY 环境变量
+#
+# ===========================================

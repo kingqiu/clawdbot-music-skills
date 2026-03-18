@@ -1,0 +1,32 @@
+{
+  "name": "music-genre",
+  "version": "1.0.0",
+  "description": "智能音乐风格查询助手，基于 RateYourMusic 的 5947 个风格数据库",
+  "author": "Clawdbot Skill System",
+  "originalAuthor": "joeseesun",
+  "data": {
+    "source": "RateYourMusic",
+    "fetchedAt": "2026-02-01",
+    "totalGenres": 5947,
+    "mainCategories": 49
+  },
+  "triggers": [
+    "查一下",
+    "什么是",
+    "推荐.*音乐风格",
+    ".*子分类"
+  ],
+  "dependencies": [
+    {
+      "name": "suno-music",
+      "optional": true,
+      "purpose": "自动风格选择"
+    }
+  ],
+  "apis": {
+    "query": "scripts/query_genre.py",
+    "recommend": "scripts/recommend_genre.py",
+    "explore": "scripts/explore_hierarchy.py",
+    "integration": "scripts/integration_api.py"
+  }
+}
